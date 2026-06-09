@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VINEA Luxury Estate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@200..600,0..1" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#hero">VINEA</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+    <nav class="nav" id="siteNav">
+      <a href="#story">Story</a>
+      <a href="#collection">Collection</a>
+      <a href="#sommelier">Sommelier</a>
+      <a href="#pairing">Pairing</a>
+      <a href="#reservation">Reservation</a>
+      <a class="nav-cta" href="#reservation">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <img class="hero-bg" src="assets/hero-pour.png" alt="Red wine being poured into a crystal glass">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Est. 1924</p>
+        <h1><span>Discover the</span><span>Art of Fine</span><span>Wine</span></h1>
+        <p class="hero-copy">Experience curated vintages, private tastings, and cellar-worthy bottles selected for elegant moments.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">Explore Collection</a>
+          <a class="btn btn-ghost" href="#reservation">Book Tasting</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#story">Scroll to Explore</a>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="container story-grid">
+        <div class="story-copy reveal">
+          <p class="eyebrow">Brand Story</p>
+          <h2>Crafted for Taste.<br>Curated for Moments.</h2>
+          <p>VINEA is a private wine estate shaped by heritage, patient cellaring, and a contemporary eye for detail. Every bottle is chosen for balance, provenance, and the occasion it deserves.</p>
+          <a class="text-link" href="#values">Explore Our Values</a>
+        </div>
+        <figure class="feature-image reveal">
+          <img src="assets/story-bottle.png" alt="Premium wine bottle on a vineyard table">
+        </figure>
+      </div>
+    </section>
+
+    <section class="collection section" id="collection">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Curated Selection</p>
+          <h2>Featured Wine Collection</h2>
+          <p>Four signature expressions for dinner, celebration, gifting, and long-term collecting.</p>
+        </div>
+        <div class="wine-grid">
+          <article class="wine-card reveal">
+            <span class="chip">Bold Red</span>
+            <img src="assets/wine-red.png" alt="Red Velvet Reserve wine bottle">
+            <h3>Red Velvet Reserve</h3>
+            <p>Dark cherry, cocoa, cedar</p>
+            <div class="card-meta"><span>2018</span><span>$145</span></div>
+          </article>
+          <article class="wine-card reveal">
+            <span class="chip">Golden White</span>
+            <img src="assets/wine-white.png" alt="Golden Blanc white wine bottle">
+            <h3>Golden Blanc</h3>
+            <p>Pear, citrus peel, mineral finish</p>
+            <div class="card-meta"><span>2021</span><span>$118</span></div>
+          </article>
+          <article class="wine-card reveal">
+            <span class="chip">Rose</span>
+            <img src="assets/wine-rose.png" alt="Rose Lumiere wine bottle">
+            <h3>Rose Lumiere</h3>
+            <p>Raspberry, petals, soft spice</p>
+            <div class="card-meta"><span>2022</span><span>$96</span></div>
+          </article>
+          <article class="wine-card reveal">
+            <span class="chip">Sparkling</span>
+            <img src="assets/wine-sparkling.png" alt="Midnight sparkling wine bottle">
+            <h3>Midnight Sparkling</h3>
+            <p>Brioche, lemon zest, fine mousse</p>
+            <div class="card-meta"><span>2019</span><span>$132</span></div>
+          </article>
+        </div>
+        <div class="center reveal">
+          <a class="btn btn-primary" href="#categories">Browse Cellar</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sommelier section" id="sommelier">
+      <img class="section-bg" src="assets/sommelier.png" alt="Professional sommelier serving guests">
+      <div class="section-shade"></div>
+      <div class="container sommelier-grid">
+        <div class="sommelier-copy reveal">
+          <p class="eyebrow">Personal Sommelier</p>
+          <h2>Your Personal Wine Experience</h2>
+          <p>Tell us the menu, mood, and guest list. Our sommelier prepares a focused recommendation from cellar-ready bottles to celebratory pours.</p>
+          <a class="btn btn-primary" href="#reservation">Get Recommendation</a>
+        </div>
+        <div class="service-list reveal">
+          <button class="service-item active" data-service="Dinner">For Dinner<span>Structured pairings for refined menus.</span></button>
+          <button class="service-item" data-service="Celebration">For Celebration<span>Magnums, sparkling, and gifts.</span></button>
+          <button class="service-item" data-service="Collection">For Collection<span>Age-worthy bottles with provenance.</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="values section" id="values">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Our Values</p>
+          <h2>Every Detail Carries Intention</h2>
+        </div>
+        <div class="value-grid">
+          <article class="value-card reveal">
+            <img src="assets/story-bottle.png" alt="Curated wine service">
+            <h3>Curated Selection</h3>
+          </article>
+          <article class="value-card reveal">
+            <img src="assets/value-service.png" alt="Crystal glass with red wine">
+            <h3>Authentic Taste</h3>
+          </article>
+          <article class="value-card reveal">
+            <img src="assets/value-moments.png" alt="Guests clinking wine glasses">
+            <h3>Meaningful Moments</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories section" id="categories">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Cellar Directory</p>
+          <h2>Popular Categories</h2>
+        </div>
+        <div class="category-grid">
+          <a class="category-card reveal" href="#collection"><img src="assets/wine-red.png" alt="Red wine"><span>Red Wine</span></a>
+          <a class="category-card reveal" href="#collection"><img src="assets/wine-white.png" alt="White wine"><span>White Wine</span></a>
+          <a class="category-card reveal" href="#collection"><img src="assets/category-gift.png" alt="Wine gift set"><span>Gift Sets</span></a>
+          <a class="category-card reveal" href="#collection"><img src="assets/category-accessories.png" alt="Wine accessories"><span>Accessories</span></a>
+          <a class="category-card reveal" href="#collection"><img src="assets/category-rare.png" alt="Rare wine"><span>Rare Bottles</span></a>
+          <a class="category-card reveal" href="#collection"><img src="assets/wine-sparkling.png" alt="Sparkling wine"><span>Sparkling</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pairing section" id="pairing">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Taste Guide</p>
+          <h2>Perfect Pairing for Every Taste</h2>
+        </div>
+        <div class="pairing-grid">
+          <article class="pairing-card reveal">
+            <img src="assets/pair-red.png" alt="Steak dinner paired with red wine">
+            <h3>Red Wine</h3>
+            <p>Grilled steak, aged cheese, roasted herbs.</p>
+          </article>
+          <article class="pairing-card reveal">
+            <img src="assets/pair-table.png" alt="Fine dining table with wine">
+            <h3>White Wine</h3>
+            <p>Seafood, citrus sauces, delicate poultry.</p>
+          </article>
+          <article class="pairing-card reveal">
+            <img src="assets/wine-rose.png" alt="Rose wine bottle">
+            <h3>Rose</h3>
+            <p>Light bites, berries, garden salads.</p>
+          </article>
+          <article class="pairing-card reveal">
+            <img src="assets/wine-sparkling.png" alt="Sparkling wine bottle">
+            <h3>Sparkling</h3>
+            <p>Canapes, oysters, celebratory courses.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="container gallery-layout">
+        <div class="gallery-title reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>A Visual Journey of Wine</h2>
+        </div>
+        <div class="masonry">
+          <img class="reveal tall" src="assets/gallery-vineyard.png" alt="Luxury vineyard at golden hour">
+          <img class="reveal" src="assets/gallery-cellar.png" alt="Luxury wine cellar">
+          <img class="reveal" src="assets/event-dinner.png" alt="Private wine tasting dinner">
+          <img class="reveal tall" src="assets/category-gift.png" alt="Luxury wine gift box">
+          <img class="reveal" src="assets/cta-bottle.png" alt="Wine bottle with grapes">
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation section" id="reservation">
+      <img class="section-bg" src="assets/event-dinner.png" alt="Private tasting event table">
+      <div class="section-shade"></div>
+      <div class="container reservation-grid">
+        <div class="reveal">
+          <p class="eyebrow">Events & Reservation</p>
+          <h2>Wine Tasting & Private Reservation</h2>
+          <p>Host an intimate tasting, cellar dinner, or guided discovery session with a dedicated wine specialist.</p>
+          <a class="btn btn-primary" href="mailto:reservation@vinea.example">Book Reservation</a>
+        </div>
+        <div class="reservation-panel reveal">
+          <div><span>01</span><strong>Wine Tasting Session</strong><p>Guided tasting across estate signatures.</p></div>
+          <div><span>02</span><strong>Private Dinner Pairing</strong><p>Curated wine course for formal dining.</p></div>
+          <div><span>03</span><strong>Corporate & Gift Packages</strong><p>Elegant bottles for premium occasions.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trusted by Collectors and Hosts</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="reveal">“A cellar experience with rare precision. Every bottle felt matched to the evening.”<cite>Amelia Hart, Private Collector</cite></blockquote>
+          <blockquote class="reveal">“The sommelier pairing turned our dinner into a complete story.”<cite>Julian Moreau, Restaurant Partner</cite></blockquote>
+          <blockquote class="reveal">“Elegant, personal, and beautifully curated from first note to final pour.”<cite>Clara Bennett, Event Host</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta section">
+      <img class="cta-bg" src="assets/cta-bottle.png" alt="Luxury wine bottle and grapes">
+      <div class="container cta-content reveal">
+        <p class="eyebrow">Find Your Bottle</p>
+        <h2>Begin Your Cellar Story</h2>
+        <p>Discover a bottle with character, provenance, and the right mood for your next table.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">Explore Collection</a>
+          <a class="btn btn-ghost" href="#reservation">Reserve a Tasting</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#hero">VINEA</a>
+        <p>Luxury estate wine, private tastings, and curated cellar experiences.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <a href="#story">Brand Story</a>
+        <a href="#collection">Collection</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <a href="mailto:reservation@vinea.example">reservation@vinea.example</a>
+        <a href="tel:+10000000000">+1 000 000 0000</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 VINEA Luxury Estate</span>
+      <span>Terms · Privacy</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

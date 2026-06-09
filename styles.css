@@ -284,7 +284,7 @@ p {
 
 .story {
   background:
-    linear-gradient(105deg, rgba(74, 6, 6, 0.95) 0 48%, transparent 48%),
+    linear-gradient(105deg, rgba(74, 6, 6, 0.95) 0 42%, transparent 42%),
     var(--noir);
 }
 
@@ -309,9 +309,10 @@ p {
 }
 
 .feature-image {
-  grid-column: 7 / span 5;
+  grid-column: 8 / span 4;
   margin: 0;
   border: 1px solid rgba(227, 194, 129, 0.18);
+  transform: translateX(clamp(0px, 3vw, 44px));
 }
 
 .feature-image img {
@@ -765,6 +766,10 @@ cite {
 
   .story {
     background: linear-gradient(180deg, var(--burgundy), var(--noir));
+  }
+
+  .feature-image {
+    transform: none;
   }
 
   .value-grid,

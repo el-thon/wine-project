@@ -3,7 +3,6 @@ const menuToggle = document.querySelector("#menuToggle");
 const nav = document.querySelector("#siteNav");
 const navLinks = [...document.querySelectorAll(".nav a[href^='#']")];
 const reveals = document.querySelectorAll(".reveal");
-const services = document.querySelectorAll(".service-item");
 
 function updateHeader() {
   header.classList.toggle("scrolled", window.scrollY > 40);
@@ -52,13 +51,6 @@ navLinks
   .map((link) => document.querySelector(link.getAttribute("href")))
   .filter(Boolean)
   .forEach((section) => sectionObserver.observe(section));
-
-services.forEach((button) => {
-  button.addEventListener("click", () => {
-    services.forEach((item) => item.classList.remove("active"));
-    button.classList.add("active");
-  });
-});
 
 window.addEventListener("scroll", updateHeader, { passive: true });
 updateHeader();

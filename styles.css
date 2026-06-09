@@ -289,7 +289,6 @@ p {
 }
 
 .story-grid,
-.sommelier-grid,
 .reservation-grid,
 .gallery-layout {
   display: grid;
@@ -303,7 +302,6 @@ p {
 }
 
 .story-copy p:not(.eyebrow),
-.sommelier-copy p,
 .reservation p,
 .cta p {
   margin: 28px 0 34px;
@@ -403,7 +401,6 @@ p {
   letter-spacing: 0.12em;
 }
 
-.sommelier,
 .reservation {
   min-height: 860px;
   display: flex;
@@ -414,48 +411,9 @@ p {
   background: linear-gradient(90deg, rgba(11, 7, 6, 0.9), rgba(11, 7, 6, 0.56), rgba(11, 7, 6, 0.88));
 }
 
-.sommelier-grid,
 .reservation-grid {
   position: relative;
   z-index: 2;
-}
-
-.sommelier-copy {
-  grid-column: 1 / span 5;
-}
-
-.service-list {
-  grid-column: 8 / span 5;
-  display: grid;
-  gap: 22px;
-}
-
-.service-item {
-  cursor: pointer;
-  text-align: left;
-  color: var(--ivory);
-  background: rgba(24, 19, 10, 0.62);
-  border: 0;
-  border-left: 1px solid rgba(227, 194, 129, 0.32);
-  padding: 20px 0 20px 26px;
-  font-family: "Playfair Display", serif;
-  font-size: 26px;
-  transition: border-color 250ms ease, color 250ms ease, transform 250ms ease;
-}
-
-.service-item span {
-  display: block;
-  margin-top: 8px;
-  color: var(--muted);
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 14px;
-}
-
-.service-item.active,
-.service-item:hover {
-  border-color: var(--gold);
-  color: var(--gold);
-  transform: translateX(8px);
 }
 
 .values {
@@ -791,7 +749,6 @@ cite {
   }
 
   .story-grid,
-  .sommelier-grid,
   .reservation-grid,
   .gallery-layout {
     grid-template-columns: 1fr;
@@ -799,8 +756,6 @@ cite {
 
   .story-copy,
   .feature-image,
-  .sommelier-copy,
-  .service-list,
   .reservation-grid > div:first-child,
   .reservation-panel,
   .gallery-title,
